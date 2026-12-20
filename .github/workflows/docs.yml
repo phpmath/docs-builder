@@ -21,12 +21,12 @@ jobs:
 
     steps:
       - name: Checkout the library with its tags
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Checkout docs-builder
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: phpmath/docs-builder
           path: .docs-builder
